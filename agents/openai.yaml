@@ -1,0 +1,7 @@
+interface:
+  display_name: "PowerPoint Tool"
+  short_description: "Read and edit PPTX slide text reliably"
+  default_prompt: "Use $pptx-tool to read this deck and answer questions from the slide text."
+
+policy:
+  allow_implicit_invocation: true
